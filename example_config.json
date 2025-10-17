@@ -1,0 +1,15 @@
+{
+  "JobFoo": {
+    "type": "queue",
+    "job": {
+      "queue_tag": "esp32-work",
+      "logic_digest_id": "12822",
+      "lock_tag": "esp32-lock",
+      "done_tags": "esp32-done",
+      "fail_tags": "esp32-fail",
+      "lookback": 600,
+      "timeout": 900,
+      "retry_failed": "y"
+    }
+  }
+}

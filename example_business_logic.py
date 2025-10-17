@@ -1,0 +1,1 @@
+output_content = ''.join(reversed(input_content))
